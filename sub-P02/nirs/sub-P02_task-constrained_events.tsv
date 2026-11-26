@@ -1,0 +1,5 @@
+onset	duration	trial_type	value
+0.0	630.4	constrained	1.0
+434.2	0.1	device_noise_interpolated	1.0
+627.4	0.3	device_noise_interpolated	1.0
+628.8	0.2	device_noise_interpolated	1.0

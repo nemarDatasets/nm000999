@@ -1,0 +1,12 @@
+{
+  "TaskName": "constrained",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 267.7,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 2,
+  "Manufacturer": "NeU",
+  "ManufacturersModelName": "HOT-2000"
+}

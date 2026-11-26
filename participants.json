@@ -1,0 +1,18 @@
+{
+  "group": {
+    "Description": "Participant occupational group (Design or Non-Design)"
+  },
+  "vis_score": {
+    "Description": "Design Attitude Measure (DAM) Visualization subscale score (mean, 1-6)"
+  },
+  "age": {
+    "Description": "Participant age in years",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex (M/F)"
+  },
+  "cond_order": {
+    "Description": "Order of block-building material-set conditions"
+  }
+}

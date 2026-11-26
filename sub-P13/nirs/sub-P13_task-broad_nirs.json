@@ -1,0 +1,12 @@
+{
+  "TaskName": "broad",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 350.8,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 2,
+  "Manufacturer": "NeU",
+  "ManufacturersModelName": "HOT-2000"
+}
