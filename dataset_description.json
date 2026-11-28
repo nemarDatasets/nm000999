@@ -1,7 +1,7 @@
 {
   "Name": "Dataset for “Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design: An exploratory wearable fNIRS study”",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
@@ -14,7 +14,7 @@
     "Kazaru Yaegashi"
   ],
   "EthicsApprovals": [
-    "The studies involving humans were approved by the Ethics Review Committee on Human Research of Tokyo City University (approval no. 2024-h08-02). The studies were conducted in accordance with the local legislation and institutional requirements. The participants provided their written informed consent to participate in this study. (pmc_html:PMC13601332 (doi:10.3389/fnrgo.2026.1928775))"
+    "The study was approved by the Ethics Review Committee on Human Research of Tokyo City University (approval no. 2024-h08-02) and conducted in accordance with the Declaration of Helsinki. All participants provided written informed consent. (associated article, doi:10.3389/fnrgo.2026.1928775, Methods; Europe PMC PMC13601332)"
   ],
   "ReferencesAndLinks": [
     "https://osf.io/6vtd2/",
@@ -26,5 +26,15 @@
       "DOI": "doi:10.17605/osf.io/6vtd2"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the OSF release (doi:10.17605/OSF.IO/6VTD2) and the associated article (doi:10.3389/fnrgo.2026.1928775).",
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Preprocessed total-hemoglobin change (dHbT) as released; this copy converts the released series, not raw device output. README.txt of the release: 'The released dHbT series are preprocessed: device-flagged samples linearly interpolated on the continuous signal; short source-detector (1 cm) regression out of the long (3 cm) channel (static, with intercept); linear detrending; baseline correction subtracting the mean of the preceding 30-s eyes-closed rest. No frequency-domain filtering or smoothing was applied. Values are in arbitrary units (a.u.) and represent a relative prefrontal hemodynamic index, not absolute concentration.'"
+    },
+    {
+      "Name": "nemar-digestion-framework fNIRS converter",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for a NEMAR BIDS release; no signal processing added."
+    }
+  ]
 }

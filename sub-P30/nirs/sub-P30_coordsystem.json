@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
   "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "Flat 2-D probe layout (x, y; z absent) stored in the source file; coordinate frame reported as Other."
+  "NIRSCoordinateSystemDescription": "The release names the measurement sites (Fp1, Fp2) and gives no coordinates; optodes.tsv coordinates are n/a."
 }
