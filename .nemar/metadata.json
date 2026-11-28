@@ -1,9 +1,51 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
+  "title": "Dataset for “Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design: An exploratory wearable fNIRS study”",
+  "description": "A BIDS-formatted wearable functional near-infrared spectroscopy (fNIRS) dataset of prefrontal cortex hemodynamics recorded during naturalistic design tasks. It accompanies the exploratory study 'Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design' (Frontiers in Neuroergonomics, 2026), which examines how material context and occupation relate to Visualization and prefrontal activity. Data are provided in SNIRF format with BIDS sidecar files. Ethics approval was granted by the Ethics Review Committee on Human Research of Tokyo City University (approval no. 2024-h08-02), and participants provided written informed consent. The data were originally shared on OSF (https://osf.io/6vtd2/) and are released under CC-BY-4.0.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Yusuke Nagamori": {
+      "orcid": "0009-0006-5419-1182"
+    },
+    "Fumika Suzuki": {},
+    "Mika Isobe": {},
+    "Haruhi Miyoshi": {},
+    "Towa Shikata": {},
+    "Takuo Ando": {},
+    "Kazaru Yaegashi": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "prefrontal cortex"
+    },
+    {
+      "term": "hemodynamics"
+    },
+    {
+      "term": "naturalistic design"
+    },
+    {
+      "term": "wearable neuroimaging"
+    },
+    {
+      "term": "neuroergonomics"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "visualization"
+    },
+    {
+      "term": "material context"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/6vtd2",
@@ -26,14 +68,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Dataset for “Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design: An exploratory wearable fNIRS study”",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "7.72 MB (54 files)"
   ],
@@ -43,32 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted wearable fNIRS dataset recording prefrontal hemodynamics while participants carried out naturalistic design tasks. It was collected for an exploratory study of how material context moderates the occupation-adjusted association between Visualization and prefrontal activity. The data are redistributed from an OSF project under CC-BY-4.0.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "hemodynamics"
-    },
-    {
-      "term": "naturalistic design"
-    },
-    {
-      "term": "wearable neuroimaging"
-    },
-    {
-      "term": "Visualization"
-    }
-  ],
-  "source_hash": "3baa67701382ef6e1659d21301c94b2faee9bdb60c84000cdb430c38b89f2197"
+  "source_hash": "f0c1d7b5266d089a8abbde0bf5b32e35d7e8df0202feedeff3565d5caa2fd2cd"
 }
