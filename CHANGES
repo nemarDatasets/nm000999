@@ -1,3 +1,6 @@
+1.0.2 2026-11-28
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.1 2026-11-28
   - DatasetType set to derivative: the release holds preprocessed dHbT in arbitrary units; the release's own processing description is quoted in GeneratedBy and README.
   - optodes.tsv x/y set to n/a and coordsystem.json corrected: the coordinates in version 1.0.0 were schematic values written by the converter, not stored in the source as the sidecar claimed.

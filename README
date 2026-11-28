@@ -21,7 +21,7 @@ NEMAR BIDS-NIRS copy of a public data release (OSF project 6vtd2), converted to 
 ## Channels, optodes and units
 
 - Two signals per recording: dHbT at Fp1 (S1_D1) and at Fp2 (S2_D2), type MISC because BIDS has no type for total hemoglobin. Each is the device's long (3 cm) channel after regression of its short (1 cm) channel, as described by the source.
-- optodes.tsv coordinates are n/a: the release gives the sites (Fp1, Fp2) and the source-detector separations but no coordinates. Version 1.0.0 listed schematic x/y values that the converter had made up; they have been removed from optodes.tsv. The probe block inside the SNIRF files still carries those schematic values (x = -0.03/0.03 m, y = 0.08/0.05 m); they are not from the source and must not be used as positions.
+- optodes.tsv coordinates are n/a: the release gives the sites (Fp1, Fp2) and the source-detector separations but no coordinates. Version 1.0.0 listed schematic x/y values that the converter had made up; they have been removed from optodes.tsv.
 - Units: arbitrary units per the source; channels.tsv units are n/a.
 
 ## Source and licence
@@ -40,3 +40,6 @@ NEMAR BIDS-NIRS copy of a public data release (OSF project 6vtd2), converted to 
 - Per-participant CSV series were split by condition and written to SNIRF as a processed HbT series (dataType 99999); values are unchanged.
 - The SNIRF files list a single wavelength (810 nm); readers that require two wavelengths (for example mne.io.read_raw_snirf) will not open them, h5py or a SNIRF library will.
 - Acquisition dates are not kept (SNIRF MeasurementDate is the placeholder 1900-01-01).
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the source gives no coordinates, and the schematic coordinates an earlier version of these files carried were removed.
+- `mne.io.read_raw_snirf` (MNE-Python 1.13.2) still does not open these files because they hold total haemoglobin only, for which MNE-Python has no channel type. h5py or a SNIRF library reads them; they pass the pysnirf2 validator.

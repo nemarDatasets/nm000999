@@ -8,5 +8,6 @@
   "RecordingType": "continuous",
   "MiscChannelCount": 2,
   "Manufacturer": "NeU",
-  "ManufacturersModelName": "HOT-2000"
+  "ManufacturersModelName": "HOT-2000",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the source gives no coordinates, and the schematic coordinates an earlier version of these files carried were removed. mne.io.read_raw_snirf (MNE-Python 1.13.2) still does not open these files because they hold total haemoglobin only, for which MNE-Python has no channel type. h5py or a SNIRF library reads them; they pass the pysnirf2 validator."
 }
