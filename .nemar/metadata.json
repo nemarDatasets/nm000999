@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for “Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design: An exploratory wearable fNIRS study”",
-  "description": "This dataset contains preprocessed prefrontal total-hemoglobin change (dHbT) recorded with a wearable single-wavelength fNIRS device at Fp1 and Fp2 while 39 participants carried out naturalistic design tasks. Each participant completed two material-set conditions (constrained and broad), giving 78 self-paced recordings. Participant-level data include group, Visualization score, age, sex, and condition order. The data are a BIDS-NIRS (SNIRF) conversion of a public OSF release that supports an exploratory study of how material context moderates the association between Visualization and prefrontal hemodynamics.",
+  "description": "Wearable functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics (Fp1 and Fp2) from 39 participants performing naturalistic design tasks under two material-set conditions (constrained and broad). The data are preprocessed total-hemoglobin change (dHbT) in arbitrary units, converted to BIDS-NIRS (SNIRF) from a public OSF release. The dataset supports an exploratory study of how material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics.",
+  "methods_description": "Data were recorded with a NeU HOT-2000 wearable single-wavelength (810 nm) fNIRS device at 10 Hz, with long (3 cm) and short (1 cm) source-detector channels at Fp1 and Fp2. Preprocessing comprised linear interpolation of device-flagged samples, short-channel regression, linear detrending, and baseline correction using the preceding 30-s eyes-closed rest. Each participant completed one self-paced recording per material-set condition.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,9 +23,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
       "term": "hemodynamics"
@@ -75,6 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Data were recorded with a NeU HOT-2000 wearable single-wavelength (810 nm) fNIRS device at 10 Hz over Fp1 and Fp2, using 3 cm long channels and 1 cm short channels. The released dHbT series were preprocessed by the depositors. Device-flagged samples were linearly interpolated, and the short channel was regressed out of the long channel. The series were then linearly detrended and baseline-corrected using the preceding 30-s eyes-closed rest. No frequency-domain filtering or smoothing was applied.",
-  "source_hash": "18e95635cd5f7620838b3e100870c4e06111627de5c11fae35cb4193f460556a"
+  "source_hash": "032408ecef35128d2e77bb9d9fc960f0e97964f20ea1f19f11ca4b10fc88e8c6"
 }
