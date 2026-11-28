@@ -1,10 +1,10 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Dataset for “Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design: An exploratory wearable fNIRS study”",
-  "description": "A BIDS-formatted wearable functional near-infrared spectroscopy (fNIRS) dataset of prefrontal cortex hemodynamics recorded during naturalistic design tasks. It accompanies the exploratory study 'Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design' (Frontiers in Neuroergonomics, 2026), which examines how material context and occupation relate to Visualization and prefrontal activity. Data are provided in SNIRF format with BIDS sidecar files. Ethics approval was granted by the Ethics Review Committee on Human Research of Tokyo City University (approval no. 2024-h08-02), and participants provided written informed consent. The data were originally shared on OSF (https://osf.io/6vtd2/) and are released under CC-BY-4.0.",
+  "description": "This dataset contains preprocessed prefrontal total-hemoglobin change (dHbT) recorded with a wearable single-wavelength fNIRS device at Fp1 and Fp2 while 39 participants carried out naturalistic design tasks. Each participant completed two material-set conditions (constrained and broad), giving 78 self-paced recordings. Participant-level data include group, Visualization score, age, sex, and condition order. The data are a BIDS-NIRS (SNIRF) conversion of a public OSF release that supports an exploratory study of how material context moderates the association between Visualization and prefrontal hemodynamics.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Yusuke Nagamori": {
@@ -22,28 +22,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "hemodynamics"
     },
     {
-      "term": "naturalistic design"
+      "term": "design cognition"
     },
     {
       "term": "wearable neuroimaging"
     },
     {
-      "term": "neuroergonomics"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "visualization"
-    },
-    {
-      "term": "material context"
+      "term": "total hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -82,5 +75,6 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f0c1d7b5266d089a8abbde0bf5b32e35d7e8df0202feedeff3565d5caa2fd2cd"
+  "methods_description": "Data were recorded with a NeU HOT-2000 wearable single-wavelength (810 nm) fNIRS device at 10 Hz over Fp1 and Fp2, using 3 cm long channels and 1 cm short channels. The released dHbT series were preprocessed by the depositors. Device-flagged samples were linearly interpolated, and the short channel was regressed out of the long channel. The series were then linearly detrended and baseline-corrected using the preceding 30-s eyes-closed rest. No frequency-domain filtering or smoothing was applied.",
+  "source_hash": "18e95635cd5f7620838b3e100870c4e06111627de5c11fae35cb4193f460556a"
 }
