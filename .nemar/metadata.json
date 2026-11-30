@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for “Material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics during naturalistic design: An exploratory wearable fNIRS study”",
-  "description": "Wearable functional near-infrared spectroscopy (fNIRS) recordings of prefrontal hemodynamics (Fp1 and Fp2) from 39 participants performing naturalistic design tasks under two material-set conditions (constrained and broad). The data are preprocessed total-hemoglobin change (dHbT) in arbitrary units, converted to BIDS-NIRS (SNIRF) from a public OSF release. The dataset supports an exploratory study of how material context moderates the occupation-adjusted association between Visualization and prefrontal hemodynamics.",
-  "methods_description": "Data were recorded with a NeU HOT-2000 wearable single-wavelength (810 nm) fNIRS device at 10 Hz, with long (3 cm) and short (1 cm) source-detector channels at Fp1 and Fp2. Preprocessing comprised linear interpolation of device-flagged samples, short-channel regression, linear detrending, and baseline correction using the preceding 30-s eyes-closed rest. Each participant completed one self-paced recording per material-set condition.",
+  "description": "This dataset contains preprocessed prefrontal total-hemoglobin change (dHbT) recorded with a wearable single-wavelength fNIRS device at Fp1 and Fp2 while 39 participants carried out naturalistic design tasks. Each participant completed two material-set conditions (constrained and broad). The study explored how material context moderates the occupation-adjusted association between Visualization scores and prefrontal hemodynamics. This is a BIDS-NIRS (SNIRF) copy of the public OSF release.",
+  "methods_description": "Data were recorded with a NeU HOT-2000 wearable single-wavelength (810 nm) fNIRS device at 10 Hz, with long (3 cm) and short (1 cm) source-detector channels at Fp1 and Fp2. Released series were preprocessed: device-flagged samples were linearly interpolated, the short-channel signal was regressed out of the long channel, and linear detrending and baseline correction against a 30-s eyes-closed rest were applied. Values are in arbitrary units.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,6 +36,18 @@
     },
     {
       "term": "total hemoglobin"
+    },
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "naturalistic task"
+    },
+    {
+      "term": "creativity"
+    },
+    {
+      "term": "neuroergonomics"
     }
   ],
   "related_identifiers": [
@@ -66,13 +78,14 @@
     "nirs"
   ],
   "sizes": [
-    "7.72 MB (54 files)"
+    "15.45 MB (107 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "032408ecef35128d2e77bb9d9fc960f0e97964f20ea1f19f11ca4b10fc88e8c6"
+  "source_hash": "a72076eb90b9b40e2cf05b19a813a72a8ff0426ab57b94412318317f5479c811"
 }
